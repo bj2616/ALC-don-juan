@@ -3,8 +3,6 @@
 Registro comunitario de precipitación en el barrio Don Juan (Laferrere, cuenca Matanza-Riachuelo), junto con la
 estación Ezeiza Aero del Servicio Meteorológico Nacional (SMN).
 
-> **Estado:** en construcción. Este repositorio es un seguimiento de lluvia hecho con la comunidad; no es un sistema
-oficial de alerta
 
 ## Tablero
 
@@ -40,11 +38,11 @@ Como referencia climática se usan dos figuras de la estación Ezeiza Aero (SMN)
 
 **Valores climatológicos medios 1991-2020:** precipitación mensual y temperaturas máxima y mínima medias.
 
-![Climograma de Ezeiza Aero 1991-2020](figuras/climograma_ezeiza_1991-2020)
+![Climograma de Ezeiza Aero 1991-2020](figuras/climograma_ezeiza_1991-2020.png)
 
 **Precipitaciones extremas 1961-2025:** máxima mensual y máxima diaria registradas en cada mes.
 
-![Precipitaciones extremas en Ezeiza Aero](figuras/precipitaciones_extremas_ezeiza_1961-2025)
+![Precipitaciones extremas en Ezeiza Aero](figuras/precipitaciones_extremas_ezeiza_1961-2025.png)
 
 *Fuente: Servicio Meteorológico Nacional (SMN).*
 
