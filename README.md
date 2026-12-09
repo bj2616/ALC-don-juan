@@ -40,11 +40,11 @@ Como referencia climática se usan dos figuras de la estación Ezeiza Aero (SMN)
 
 **Valores climatológicos medios 1991-2020:** precipitación mensual y temperaturas máxima y mínima medias.
 
-![Climograma de Ezeiza Aero 1991-2020](figuras/climograma_ezeiza_1991-2020.png)
+![Climograma de Ezeiza Aero 1991-2020](figuras/climograma_ezeiza_1991-2020)
 
 **Precipitaciones extremas 1961-2025:** máxima mensual y máxima diaria registradas en cada mes.
 
-![Precipitaciones extremas en Ezeiza Aero](figuras/precipitaciones_extremas_ezeiza_1961-2025.png)
+![Precipitaciones extremas en Ezeiza Aero](figuras/precipitaciones_extremas_ezeiza_1961-2025)
 
 *Fuente: Servicio Meteorológico Nacional (SMN).*
 
